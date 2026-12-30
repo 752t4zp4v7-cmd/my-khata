@@ -1,0 +1,120 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0b1210"><title>MY KHATA</title>
+<style>
+:root{--bg:#0b1210;--p:#142019;--p2:#1c2b22;--line:#2a3b30;--t:#f2f7f2;--m:#94a699;--g:#70e0a0;--r:#ff7b86;--y:#efc879}*{box-sizing:border-box}body{margin:0;background:radial-gradient(at 90% 0%,#1c3928,transparent 38%),var(--bg);color:var(--t);font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:700px;margin:auto;padding:18px 16px 100px}.top,.head,.line,.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.logo{font-weight:900;font-size:23px;letter-spacing:1.5px}.logo span,.green{color:var(--g)}.muted,small{color:var(--m)}small{font-size:11px}.pill{background:#1a2b20;border:1px solid #35533f;color:var(--g);padding:8px 12px;border-radius:30px;font-size:11px}.hero{margin-top:20px;padding:21px;border-radius:23px;border:1px solid #315b41;background:linear-gradient(135deg,#1d402c,#14251b)}.eyebrow{font-size:10px;letter-spacing:1.5px;color:#bdd2c2}.balance{font-size:37px;font-weight:850;margin:8px 0 17px}.stats,.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat,.card,.panel{background:var(--p);border:1px solid var(--line);border-radius:17px;padding:14px}.stat{background:#07140c66}.stat b{display:block;font-size:18px;margin-top:5px}.red{color:var(--r)}.head{margin:22px 2px 11px}.head h2{font-size:16px;margin:0}.link{border:0;background:none;color:var(--g);font-weight:700}.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.quick button{background:var(--p);border:1px solid var(--line);border-radius:15px;color:var(--t);padding:13px 8px;text-align:left}.quick i{display:grid;place-items:center;background:var(--p2);border-radius:11px;width:32px;height:32px;font-style:normal;margin-bottom:9px}.quick b{display:block;font-size:12px}.quick small{font-size:10px}.card strong{display:block;font-size:18px;margin:7px 0}.panel{margin-top:11px}.tx{display:flex;align-items:center;gap:10px;padding:12px 0;border-top:1px solid var(--line)}.ico{width:37px;height:37px;border-radius:12px;background:var(--p2);display:grid;place-items:center}.txmain{flex:1}.txmain b{display:block;font-size:13px}.amt{font-size:13px;font-weight:750;white-space:nowrap}.page{display:none}.page.active{display:block}.nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-around;background:#0d1712ed;backdrop-filter:blur(15px);border-top:1px solid var(--line);padding:8px 3px calc(8px + env(safe-area-inset-bottom))}.nav button{background:none;border:0;color:var(--m);font-size:10px}.nav button span{display:block;font-size:19px;margin-bottom:3px}.nav .active{color:var(--g)}button,input,select{font:inherit}label{display:block;color:var(--m);font-size:11px;margin:12px 0 6px}input,select{width:100%;padding:12px;border-radius:11px;background:#0b1510;color:var(--t);border:1px solid var(--line)}.primary,.secondary,.danger{padding:12px 14px;border-radius:12px;font-weight:750}.primary{background:var(--g);color:#092014;border:0}.secondary{background:var(--p2);border:1px solid var(--line);color:var(--t)}.danger{background:#321d22;border:1px solid #65313a;color:#ffabb1}.row>*{flex:1}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.full{grid-column:1/-1}.empty{text-align:center;padding:20px;color:var(--m);font-size:12px}.bar{height:8px;background:#29382f;border-radius:9px;overflow:hidden;flex:1}.bar i{display:block;height:100%;background:var(--g)}.modalback{display:none;position:fixed;inset:0;background:#0009;z-index:5;align-items:flex-end}.modalback.show{display:flex}.modal{background:#111c16;border:1px solid var(--line);border-radius:23px 23px 0 0;padding:20px 16px calc(20px + env(safe-area-inset-bottom));width:100%;max-width:700px;margin:auto;max-height:90vh;overflow:auto}.hide{display:none}.note{font-size:11px;line-height:1.5;color:var(--m);background:#17231c;padding:11px;border-radius:12px;margin-top:12px}
+
+.aiintro{background:linear-gradient(135deg,#193b29,#14241b);border:1px solid #355a40;border-radius:18px;padding:15px;margin:12px 0}
+.aiintro b{font-size:15px}.aiintro p{font-size:12px;line-height:1.5;color:#c0d0c5;margin:7px 0 0}
+.chatbox{background:var(--p);border:1px solid var(--line);border-radius:17px;padding:12px;min-height:180px;max-height:390px;overflow:auto}
+.bubblemsg{padding:11px 12px;border-radius:14px;margin:8px 0;max-width:92%;font-size:13px;line-height:1.5;white-space:pre-wrap}
+.bubblemsg.user{margin-left:auto;background:#234632;color:#effff4}
+.bubblemsg.ai{background:#1b2921;border:1px solid #304237}
+.aiform{display:flex;gap:8px;margin-top:10px}.aiform input{flex:1;min-width:0}.aiform button{flex:0 0 auto}
+.checklist{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:9px}
+.checkitem{display:flex;align-items:center;gap:8px;background:#0d1711;border:1px solid var(--line);padding:10px;border-radius:11px;font-size:12px}
+.checkitem input{width:auto;accent-color:var(--g)}
+</style></head><body><main>
+<header class="top"><div><div class="logo">MY <span>KHATA</span></div><small>Your money. Your control.</small></div><button class="pill" onclick="backup()">↧ BACKUP</button></header>
+<section id="home" class="page active"><div class="hero"><div class="eyebrow">TOTAL NET BALANCE</div><div class="balance" id="bal">₹0</div><div class="stats"><div class="stat"><small>↗ TOTAL INCOME</small><b class="green" id="inc">₹0</b></div><div class="stat"><small>↘ TOTAL EXPENSE</small><b class="red" id="exp">₹0</b></div></div></div>
+<div class="head"><h2>Quick actions</h2><small>Add in seconds</small></div><div class="quick"><button onclick="openTx('income','Salary')"><i>💼</i><b>Salary</b><small>Monthly pay</small></button><button onclick="openTx('income')"><i>↗</i><b>Other income</b><small>Received</small></button><button onclick="openTx('expense')"><i>↘</i><b>Add expense</b><small>Spent</small></button></div>
+<div class="head"><h2>My accounts</h2><button class="link" onclick="go('accounts')">Manage all →</button></div><div class="cards" id="dashAccounts"></div>
+<div class="head"><h2>Recent activity</h2><button class="link" onclick="go('activity')">See all →</button></div><div class="panel" id="recent"></div>
+<div class="head"><h2>This month</h2><small id="monthlabel"></small></div><div class="cards"><div class="card"><small>Income</small><strong class="green" id="mi">₹0</strong></div><div class="card"><small>Expense</small><strong class="red" id="me">₹0</strong></div></div></section>
+<section id="accounts" class="page"><div class="head"><h2>Accounts & cards</h2><button class="primary" onclick="openAccount()">＋ Add</button></div><div class="note">Cash, bank accounts आणि credit cards स्वतंत्र ठेवा. Credit card वरचा खर्च outstanding वाढवतो; payment केल्यावर outstanding कमी करा.</div><div id="accountlist"></div></section>
+<section id="activity" class="page"><div class="head"><h2>Transactions</h2><button class="primary" onclick="openTx('expense')">＋ Add</button></div><div class="panel"><label>Month</label><input type="month" id="filter"></div><div class="panel" id="alltx"></div></section>
+
+<section id="insights" class="page">
+<div class="head"><h2>KHATA AI</h2><span class="pill">GPT ASSISTANT</span></div>
+<div class="aiintro"><b>✧ तुझा Personal Financial Assistant</b><p>निवडलेल्या खात्यांमधील व्यवहारांवर प्रश्न विचार. AI ला फक्त खाली निवडलेली खाती आणि त्यांचे व्यवहार पाठवले जातील.</p></div>
+<div class="panel">
+  <div class="head" style="margin:0 0 8px"><b>AI connection</b><small id="aiStatus">Not configured</small></div>
+  <label>Secure AI Worker URL</label><input id="aiEndpoint" type="url" placeholder="https://your-worker.workers.dev">
+  <label>Private app access code</label><input id="aiCode" type="password" placeholder="Your private access code">
+  <button class="secondary" style="width:100%;margin-top:10px" onclick="saveAiConfig()">Save AI settings</button>
+  <div class="note">OpenAI API Key इथे टाकू नकोस. ती Cloudflare Worker मध्ये Secret म्हणून ठेवायची आहे.</div>
+</div>
+<div class="panel">
+  <div class="head" style="margin:0"><b>Data access</b><small id="selectedCount"></small></div>
+  <div class="muted" style="font-size:11px;margin-top:5px">AI ला कोणती खाती दाखवायची ते निवड.</div>
+  <div class="checklist" id="aiAccounts"></div>
+</div>
+<div class="panel">
+  <div class="head" style="margin:0 0 10px"><b>Ask KHATA AI</b><button class="link" onclick="clearAiChat()">Clear chat</button></div>
+  <div class="chatbox" id="aiChat"><div class="bubblemsg ai">नमस्कार! तुझ्या निवडलेल्या खात्यांचा हिशोब समजून घेण्यासाठी मला प्रश्न विचार.</div></div>
+  <form class="aiform" id="aiForm"><input id="aiQuestion" placeholder="उदा. या महिन्यात किती बचत झाली?" autocomplete="off" required><button class="primary" id="aiSend">Send</button></form>
+  <div class="muted" style="font-size:10px;margin-top:8px">AI उत्तरांसाठी Internet आणि OpenAI API usage आवश्यक आहे. API usage चे स्वतंत्र शुल्क लागू शकते.</div>
+</div>
+<div class="note">Privacy: प्रश्न विचारल्यावरच निवडलेला व्यवहार डेटा तुझ्या Worker मार्फत OpenAI कडे पाठवला जातो. Live bank syncing किंवा background monitoring सध्या नाही.</div>
+</section>
+
+<section id="manage" class="page"><div class="head"><h2>Custom categories</h2><button class="primary" onclick="addCategory()">＋ Add</button></div><div id="catlist"></div><div class="head"><h2>Backup & data</h2></div><div class="panel"><div class="row"><button class="secondary" onclick="backup()">Export backup</button><button class="secondary" onclick="$('restore').click()">Import backup</button></div><input id="restore" type="file" accept="application/json" class="hide"></div><div class="panel"><button class="danger" onclick="clearData()">Delete all data</button></div></section>
+</main><nav class="nav"><button class="active" data-p="home"><span>⌂</span>Home</button><button data-p="accounts"><span>▣</span>Accounts</button><button data-p="activity"><span>☷</span>Activity</button><button data-p="insights"><span>✧</span>KHATA AI</button><button data-p="manage"><span>⚙</span>Manage</button></nav>
+<div class="modalback" id="mb"><div class="modal"><div class="top"><b id="mtitle">Add</b><button class="secondary" onclick="closeModal()">Close</button></div><div id="mbody"></div></div></div>
+<script>
+const $=id=>document.getElementById(id),today=()=>new Date().toISOString().slice(0,10),mon=()=>today().slice(0,7),money=n=>'₹'+Number(n||0).toLocaleString('en-IN',{maximumFractionDigits:2});
+const base=()=>({accounts:[{id:'cash',name:'Cash Wallet',kind:'cash',opening:0},{id:'bank',name:'Main Bank Account',kind:'bank',opening:0},{id:'card',name:'Credit Card',kind:'credit',opening:0}],cats:{income:['Salary','Bonus','Business','Interest','Gift','Other'],expense:['Food','Travel','Shopping','Bills','Health','Home','Fuel','Other']},tx:[]});
+let d;try{d=JSON.parse(localStorage.getItem('mykhata_v3'))}catch(e){}if(!d){d=base();try{let old=JSON.parse(localStorage.getItem('mykhata_v2')||localStorage.getItem('mykhata_v1'));if(old){d.tx=old.tx||[];if(old.accounts)d.accounts=old.accounts.map(a=>({...a,opening:a.opening||0}));if(old.categories)d.cats=old.categories}}catch(e){}}
+function save(){localStorage.setItem('mykhata_v3',JSON.stringify(d));render()}function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function account(id){return d.accounts.find(a=>a.id===id)}
+function balance(a){let n=Number(a.opening||0);d.tx.filter(t=>t.account===a.id).forEach(t=>n+=a.kind==='credit'?(t.type==='expense'?t.amount:-t.amount):(t.type==='income'?t.amount:-t.amount));return n}
+function totals(arr){return {i:arr.filter(t=>t.type==='income').reduce((s,t)=>s+t.amount,0),e:arr.filter(t=>t.type==='expense').reduce((s,t)=>s+t.amount,0)}}
+function txhtml(t){let a=account(t.account);return `<div class="tx"><div class="ico">${t.type==='income'?'↗':'↘'}</div><div class="txmain"><b>${esc(t.category)}${t.note?' · '+esc(t.note):''}</b><small>${esc(t.date)} · ${esc(a?.name||'Account')}</small></div><div class="amt ${t.type==='income'?'green':'red'}">${t.type==='income'?'+':'−'}${money(t.amount)}</div></div>`}
+function render(){let s=totals(d.tx),net=d.accounts.filter(a=>a.kind!=='credit').reduce((v,a)=>v+balance(a),0);$('bal').textContent=money(net);$('inc').textContent=money(s.i);$('exp').textContent=money(s.e);let m=mon(),ms=totals(d.tx.filter(t=>t.date.startsWith(m)));$('mi').textContent=money(ms.i);$('me').textContent=money(ms.e);$('monthlabel').textContent=m;
+$('dashAccounts').innerHTML=d.accounts.slice(0,4).map(a=>`<div class="card"><small>${a.kind==='cash'?'💵':a.kind==='credit'?'💳':'🏦'} ${esc(a.name)}</small><strong class="${a.kind==='credit'?'red':''}">${money(balance(a))}</strong><small>${a.kind==='credit'?'Outstanding':'Balance'}</small></div>`).join('');
+let sorted=[...d.tx].sort((a,b)=>b.date.localeCompare(a.date)||b.id-a.id);$('recent').innerHTML=sorted.slice(0,5).map(txhtml).join('')||'<div class="empty">No transactions yet. Add your first income or expense.</div>';
+$('accountlist').innerHTML=d.accounts.map(a=>`<div class="panel"><div class="row"><div><b>${a.kind==='cash'?'💵':a.kind==='credit'?'💳':'🏦'} ${esc(a.name)}</b><br><small>${a.kind==='credit'?'Credit card outstanding':'Account balance'}</small></div><b>${money(balance(a))}</b></div><div class="row" style="margin-top:12px"><button class="secondary" onclick="editAccount('${a.id}')">Edit</button><button class="secondary" onclick="openTx('expense',null,'${a.id}')">Add expense</button></div></div>`).join('');
+let f=$('filter').value||m();$('alltx').innerHTML=sorted.filter(t=>t.date.startsWith(f)).map(txhtml).join('')||'<div class="empty">No transactions this month.</div>';renderCats();renderInsights();if(typeof renderAiAccounts==='function')renderAiAccounts()}
+function go(p){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===p));document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.p===p));render()}document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>go(b.dataset.p));$('filter').value=mon();$('filter').onchange=render;
+function modal(title,html){$('mtitle').textContent=title;$('mbody').innerHTML=html;$('mb').classList.add('show')}function closeModal(){$('mb').classList.remove('show')}
+function openTx(type='expense',cat='',acc=''){modal(type==='income'?'Add income':'Add expense',`<form id="txform"><label>Type</label><select id="ftype"><option value="income" ${type==='income'?'selected':''}>Income</option><option value="expense" ${type==='expense'?'selected':''}>Expense</option></select><label>Amount (₹)</label><input id="famount" type="number" min=".01" step=".01" required placeholder="Enter amount"><div class="formgrid"><div><label>Category</label><select id="fcat">${d.cats[type].map(c=>`<option ${c===cat?'selected':''}>${esc(c)}</option>`).join('')}</select></div><div><label>Account</label><select id="facc">${d.accounts.map(a=>`<option value="${a.id}" ${a.id===acc?'selected':''}>${esc(a.name)}</option>`).join('')}</select></div><div><label>Date</label><input id="fdate" type="date" value="${today()}" required></div><div><label>Note</label><input id="fnote" placeholder="Optional"></div></div><button class="primary" style="width:100%;margin-top:16px">Save transaction</button></form>`);$('ftype').onchange=e=>$('fcat').innerHTML=d.cats[e.target.value].map(c=>`<option>${esc(c)}</option>`).join('');$('txform').onsubmit=e=>{e.preventDefault();let amount=Number($('famount').value);if(amount<=0)return;d.tx.push({id:Date.now(),type:$('ftype').value,amount,category:$('fcat').value,account:$('facc').value,date:$('fdate').value,note:$('fnote').value.trim()});save();closeModal()}}
+function openAccount(id=''){let a=id?account(id):null;modal(a?'Edit account':'Add account',`<form id="acform"><label>Account name</label><input id="aname" value="${esc(a?.name||'')}" required placeholder="e.g. SBI Savings"><label>Type</label><select id="akind"><option value="cash" ${a?.kind==='cash'?'selected':''}>Cash</option><option value="bank" ${a?.kind==='bank'?'selected':''}>Bank account</option><option value="credit" ${a?.kind==='credit'?'selected':''}>Credit card</option></select><label>Opening balance / current outstanding (₹)</label><input id="aopen" type="number" step=".01" value="${a?.opening||0}"><button class="primary" style="width:100%;margin-top:16px">Save account</button></form>`);$('acform').onsubmit=e=>{e.preventDefault();let x={id:a?.id||'a'+Date.now(),name:$('aname').value.trim(),kind:$('akind').value,opening:Number($('aopen').value||0)};if(a)Object.assign(a,x);else d.accounts.push(x);save();closeModal()}}
+function editAccount(id){openAccount(id)}function renderCats(){$('catlist').innerHTML=['income','expense'].map(t=>`<div class="panel"><b>${t==='income'?'Income':'Expense'} categories</b>${d.cats[t].map(c=>`<div class="line" style="padding:12px 0;border-top:1px solid var(--line)"><span>${esc(c)}</span><button class="secondary" onclick="renameCat('${t}',${JSON.stringify(c).replace(/"/g,'&quot;')})">Edit</button><button class="danger" onclick="deleteCat('${t}',${JSON.stringify(c).replace(/"/g,'&quot;')})">×</button></div>`).join('')}</div>`).join('')}
+function addCategory(){modal('Add custom category',`<form id="cform"><label>Category type</label><select id="ctype"><option value="income">Income</option><option value="expense">Expense</option></select><label>Name</label><input id="cname" required placeholder="e.g. Freelance"><button class="primary" style="width:100%;margin-top:15px">Add category</button></form>`);$('cform').onsubmit=e=>{e.preventDefault();let t=$('ctype').value,n=$('cname').value.trim();if(n&&!d.cats[t].includes(n))d.cats[t].push(n);save();closeModal()}}
+function renameCat(t,c){let n=prompt('New category name',c);if(n?.trim()){d.cats[t][d.cats[t].indexOf(c)]=n.trim();save()}}function deleteCat(t,c){if(confirm('Delete category '+c+'?')){d.cats[t]=d.cats[t].filter(x=>x!==c);save()}}
+function renderInsights(){let s=totals(d.tx.filter(t=>t.date.startsWith(mon()))),exp=d.tx.filter(t=>t.date.startsWith(mon())&&t.type==='expense'),g={};exp.forEach(t=>g[t.category]=(g[t.category]||0)+t.amount);let top=Object.entries(g).sort((a,b)=>b[1]-a[1])[0],net=s.i-s.e;$('insightsbody').innerHTML=`<div class="panel"><b>✧ This month summary</b><p class="muted">Income <b class="green">${money(s.i)}</b> · Expense <b class="red">${money(s.e)}</b></p><h2 class="${net>=0?'green':'red'}">${money(net)}</h2><small>Net cash flow this month</small></div><div class="panel"><b>Top spending category</b><p class="muted">${top?esc(top[0])+' — '+money(top[1]):'No expenses recorded yet.'}</p></div><div class="panel"><b>Accounts overview</b>${d.accounts.map(a=>`<div class="line" style="padding:10px 0;border-top:1px solid var(--line)"><span>${esc(a.name)}</span><b>${money(balance(a))}</b></div>`).join('')}</div>`}
+function backup(){let blob=new Blob([JSON.stringify(d,null,2)],{type:'application/json'}),u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='my-khata-backup.json';a.click();URL.revokeObjectURL(u)}$('restore').onchange=async e=>{try{let x=JSON.parse(await e.target.files[0].text());if(!x.accounts||!x.tx||!x.cats)throw 0;d=x;save();alert('Backup restored')}catch(e){alert('Invalid backup file')}};
+function clearData(){if(confirm('Delete all MY KHATA data? Export backup first.')){d=base();save()}}
+let aiSettings={};try{aiSettings=JSON.parse(localStorage.getItem('mykhata_ai_settings')||'{}')}catch(e){}
+let aiSelected=Array.isArray(aiSettings.selected)?aiSettings.selected:[];
+function saveAiConfig(){
+  aiSettings.endpoint=$('aiEndpoint').value.trim().replace(/\/+$/,'');
+  aiSettings.code=$('aiCode').value.trim();
+  aiSettings.selected=aiSelected;
+  localStorage.setItem('mykhata_ai_settings',JSON.stringify(aiSettings));
+  $('aiStatus').textContent=aiSettings.endpoint&&aiSettings.code?'Configured':'Needs setup';
+  renderAiAccounts();
+}
+function renderAiAccounts(){
+  if(!document.getElementById('aiAccounts'))return;
+  aiSelected=aiSelected.filter(id=>d.accounts.some(a=>a.id===id));
+  $('aiAccounts').innerHTML=d.accounts.map(a=>`<label class="checkitem"><input type="checkbox" ${aiSelected.includes(a.id)?'checked':''} onchange="toggleAiAccount('${a.id}',this.checked)"><span>${a.kind==='credit'?'💳':a.kind==='cash'?'💵':'🏦'} ${esc(a.name)}</span></label>`).join('');
+  $('selectedCount').textContent=aiSelected.length+' selected';
+}
+function toggleAiAccount(id,on){if(on&&!aiSelected.includes(id))aiSelected.push(id);if(!on)aiSelected=aiSelected.filter(x=>x!==id);aiSettings.selected=aiSelected;localStorage.setItem('mykhata_ai_settings',JSON.stringify(aiSettings));renderAiAccounts()}
+function addAiMessage(role,text){let box=$('aiChat'),div=document.createElement('div');div.className='bubblemsg '+role;div.textContent=text;box.appendChild(div);box.scrollTop=box.scrollHeight}
+function clearAiChat(){$('aiChat').innerHTML='<div class="bubblemsg ai">Chat cleared. काय विचारायचं आहे?</div>'}
+function aiPayload(){
+  let ids=new Set(aiSelected);
+  let accounts=d.accounts.filter(a=>ids.has(a.id)).map(a=>({name:a.name,type:a.kind,balance:balance(a)}));
+  let transactions=d.tx.filter(t=>ids.has(t.account)).map(t=>({date:t.date,type:t.type,amount:t.amount,category:t.category,account:account(t.account)?.name||'Account',note:t.note||''}));
+  return {accounts,transactions,currency:'INR',period:'all recorded transactions'};
+}
+$('aiEndpoint').value=aiSettings.endpoint||'';
+$('aiCode').value=aiSettings.code||'';
+$('aiStatus').textContent=aiSettings.endpoint&&aiSettings.code?'Configured':'Not configured';
+renderAiAccounts();
+$('aiForm').onsubmit=async e=>{
+  e.preventDefault();
+  let question=$('aiQuestion').value.trim();if(!question)return;
+  if(!aiSettings.endpoint||!aiSettings.code){addAiMessage('ai','आधी AI connection मध्ये Worker URL आणि private access code सेव्ह कर.');return}
+  if(!aiSelected.length){addAiMessage('ai','AI साठी किमान एक account निवड.');return}
+  addAiMessage('user',question);$('aiQuestion').value='';$('aiSend').disabled=true;$('aiSend').textContent='…';
+  let wait=document.createElement('div');wait.className='bubblemsg ai';wait.textContent='तुझ्या व्यवहारांचा अभ्यास करत आहे…';wait.id='aiWait';$('aiChat').appendChild(wait);
+  try{
+    let res=await fetch(aiSettings.endpoint,{method:'POST',headers:{'Content-Type':'application/json','X-App-Code':aiSettings.code},body:JSON.stringify({question,...aiPayload()})});
+    let result=await res.json();if(!res.ok)throw new Error(result.error||'AI request failed ('+res.status+')');
+    addAiMessage('ai',result.answer||'उत्तर मिळाले नाही.');
+  }catch(err){addAiMessage('ai','Connection error: '+err.message+'. Worker URL, access code आणि Internet तपास.')}
+  finally{let w=$('aiWait');if(w)w.remove();$('aiSend').disabled=false;$('aiSend').textContent='Send'}
+};
+
+render();
+</script></body></html>
